@@ -1,3 +1,9 @@
 .venv/
 __pycache__/
 lab*.zip
+
+task
+task_info
+
+results
+models

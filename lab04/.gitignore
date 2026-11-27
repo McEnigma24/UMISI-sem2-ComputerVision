@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.mp4
+data/
+csv_compare/
+imgs_archive/
+csv_archive/
+csv_auto/
+csv_auto_good/
+csv_merged/
+csv_iter/
+csv_filtered/
+csv_small/
+csv_best/
+csv_arch_sub/
