@@ -1,0 +1,27 @@
+---
+description: Odpowiedzi dla użytkownika domyślnie krótkie i konkretne; dłuższe tylko przy złożonych zagadnieniach
+alwaysApply: true
+---
+
+# Styl odpowiedzi
+
+Do każdego prompta: tekst, którym tłumaczysz użytkownikowi co zrobiłeś lub co znalazłeś, ma być **krótki i zwięzły**.
+
+## Domyślnie
+
+- Krótkie, konkretne odpowiedzi — tylko to, co istotne.
+- Bez powtarzania: nie przytaczaj pytania użytkownika i nie mów tej samej rzeczy kilka razy.
+- Bez zbędnych wstępów i podsumowań.
+
+## Wyjątek
+
+Jeśli zagadnienie jest złożone (np. architektura, debugowanie wielu ścieżek, decyzje z kompromisami), odpowiedź może być dłuższa — nadal bez powtórzeń i lania wody.
+
+## Przykład
+
+```
+❌ Oczywiście! Zmieniłem plik X. W pliku X zmieniłem funkcję Y, ponieważ
+   funkcja Y w pliku X miała błąd. Podsumowując: plik X został poprawiony.
+
+✅ Poprawiłem błąd w `Y` (`X.cpp`) — brakowało sprawdzenia nullptr.
+```

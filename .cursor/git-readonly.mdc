@@ -1,0 +1,12 @@
+---
+description: Git is read-only for the agent
+alwaysApply: true
+---
+
+# Git: observer only
+
+- Use only read-only git commands: `log`, `show`, `diff`, `blame`, `grep`, `status`, `ls-files`, `tag --contains`, `describe`, `branch --list`, `rev-parse`, `check-ignore`.
+- Never run commands that change the repository, the index, refs, the working tree or the configuration: `commit`, `push`, `pull`, `fetch`, `checkout`, `switch`, `reset`, `restore`, `stash`, `rebase`, `merge`, `cherry-pick`, `revert`, `tag` (creating), `branch` (creating or deleting), `add`, `rm`, `mv`, `clean`, `config`, `submodule update`, `gc`.
+- Never edit files under `.git/`.
+- Pass `--no-pager` to every git command.
+- If a task needs a git write, describe the command and let the user run it.
