@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+# duże checkpointy epok — zostaw latest/best jeśli potrzebne do CV
+models/checkpoints/**/epoch_*.pt

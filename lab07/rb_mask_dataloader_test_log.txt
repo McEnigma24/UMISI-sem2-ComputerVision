@@ -1,0 +1,31 @@
+========================================================================
+WERYFIKACJA PODZIAŁU NIEZALEŻNEGO OD OSOBY (PERSON-INDEPENDENT SPLIT)
+========================================================================
+Osoby TRENINGOWE (8): ['001', '002', '003', '004', '005', '008', '009', '010']
+Osoby TESTOWE    (2): ['006', '007']
+
+Podfoldery TRENINGOWE: ['001_d26arrd1', '002_m2vcrrd1', '003_ovggrrd1', '004_uq6krrd1', '005_hmqayvd1', '008_vll1trd1', '009_iyeg5td1', '010_cxi86td1']
+Podfoldery TESTOWE   : ['006_ewwssrd1', '007_wf30trd1']
+
+[OK] Potwierdzono 0% nakładania się osób (osoba '044' i nagrania '_' wyłącznie w Train).
+Okna TRENINGOWE: 17316 | Rozkład klas: {0: 5781, 1: 3553, 2: 524, 3: 563, 4: 508, 5: 597, 6: 453, 7: 476, 8: 562, 9: 481, 10: 499, 11: 540, 12: 519, 13: 618, 14: 537, 15: 563, 16: 542}
+Okna TESTOWE   : 3907 | Rozkład klas: {0: 1409, 1: 834, 2: 135, 3: 129, 4: 104, 5: 130, 6: 99, 7: 113, 8: 127, 9: 118, 10: 115, 11: 116, 12: 115, 13: 142, 14: 105, 15: 63, 16: 53}
+========================================================================
+
+--- Testowanie TRAIN LOADER (pierwsze 5 paczek) ---
+Paczka 1/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [0, 1, 2, 3, 4, 5, 7, 11, 13, 14, 15, 16]
+Paczka 2/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [0, 1, 2, 3, 8, 9, 10, 11, 13, 14, 15, 16]
+Paczka 3/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [0, 1, 2, 3, 4, 7, 9, 10, 11, 12, 14]
+Paczka 4/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [0, 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 15, 16]
+Paczka 5/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [0, 1, 2, 5, 7, 8, 9, 10, 11]
+Wczytano 5 paczek z TRAIN LOADER w czasie 7.791s.
+
+--- Testowanie TEST LOADER (pierwsze 5 paczek) ---
+Paczka 1/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [0, 1]
+Paczka 2/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [1]
+Paczka 3/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [0, 1]
+Paczka 4/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [1]
+Paczka 5/5 | Maski: (32, 1, 11, 134, 102) (torch.float32) | Wartości pikseli: [0.0, 1.0] | Etykiety: (32,) -> [0, 1]
+Wczytano 5 paczek z TEST LOADER w czasie 7.654s.
+
+Wszystkie testy DataLoadera zakończyły się sukcesem!
