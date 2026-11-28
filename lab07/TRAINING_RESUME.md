@@ -9,9 +9,9 @@ Zatrzymano ręcznie (2026-11-28). Przed kolejnym treningiem: `python prepare_dat
 | `prepare_data.py` → `data/cache/` | gotowe (20 nagrań, 64×64) |
 | `check_dataloader.py` | OK, 0 mismatch vs oryginał |
 | **c3d** trening | **ukończony** — `models/c3d_best.pt`, `results/c3d/` |
-| **cnnlstm** | nie trenowany |
-| **cnntransformer** | nie trenowany |
-| `evaluate.py` | czeka na checkpointy pozostałych modeli |
+| **cnnlstm** | **ukończony** — `models/cnnlstm_best.pt`, test acc ≈ 0,741 |
+| **cnntransformer** | **ukończony** — `models/cnntransformer_best.pt`, test acc ≈ 0,734 |
+| `evaluate.py` | do uruchomienia (`python evaluate.py`) |
 | `sprawozdanie.md` / PDF / zip | do zrobienia po pełnym treningu |
 
 ### Wynik C3D (test, okna)
